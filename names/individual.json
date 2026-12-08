@@ -1,4 +1,4 @@
-{"format":1,"list":"OFAC SDN","as_of":"2026-12-07","type":"Individual","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
+{"format":1,"list":"OFAC SDN","as_of":"2026-12-08","type":"Individual","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
 [2674,"ABBAS, Abu",[["ZAYDAN, Muhammad","strong"]],["SDGT"],["10 Dec 1948"],[],[],[]],
 [2675,"AL RAHMAN, Shaykh Umar Abd",[],["SDGT"],["03 May 1938"],["Egypt"],[],[]],
 [2676,"AL ZAWAHIRI, Dr. Ayman",[["AL-ZAWAHIRI, Ayman","strong"],["SALIM, Ahmad Fuad","strong"],["AL-ZAWAHIRI, Aiman Muhammad Rabi","strong"]],["SDGT"],["19 Jun 1951"],["Giza, Egypt"],[],[]],
@@ -755,7 +755,7 @@
 [11018,"KONY, Joseph",[],["SDGT","CAR"],["1959","1960","18 Sep 1964","1961","1963","1965"],["Odek, Omoro, Gulu, Uganda","Palaro Village, Palaro Parish, Omoro County, Gulu District, Uganda","Atyak, Uganda"],["Uganda"],[]],
 [11021,"AL-UBAYDI, Ahmad Hassan Kaka",[["AL NOBANI, Ali","strong"],["HAZIM KAKA","strong"],["AL-OBEIDI, Ahmed Hassan Kaka","strong"]],["IRAQ3"],["1949"],["Baghdad, Iraq"],["Iraq"],[]],
 [11169,"AL-DARI, Harith Sulayman",[["AL-DARI, Harith","strong"],["AL-DHARI, Harith","strong"],["AL-DARI AL-ZAWBAI, Harith","strong"],["AL-DHARI, Harith S.","strong"],["AL DARI, Hareth","strong"],["AL-DAURI, Hareth","strong"],["DARI AL-ZAWBA'I, Harith","strong"],["AL-DURI, Harith","strong"]],["IRAQ3"],["1941"],["Baghdad, Iraq"],["Iraq"],["Iraq"]],
-[11170,"AL-KABI, Arkam 'Abbas",[["AL-KA'BI, Akram Abas","strong"],["AL-KA'ABI, Sheik Akram","strong"],["AL-KA'ABI, Shaykh Abu-Akram","strong"],["ABU-MUHAMMAD","weak"],["KARUMI","weak"],["'ALI, Abu","weak"],["AL-KABI, Akram 'Abbas","strong"]],["IRAQ3","SDGT"],["17 Jul 1977","circa 1976","circa 1973"],["al 'Amarah, Iraq","al Kalamiy, Iraq","Baghdad, Iraq"],["Iraq"],[]],
+[11170,"AL-KABI, Arkam 'Abbas",[["AL-KA'BI, Akram Abas","strong"],["AL-KA'ABI, Sheik Akram","strong"],["AL-KA'ABI, Shaykh Abu-Akram","strong"],["ABU-MUHAMMAD","weak"],["KARUMI","weak"],["'ALI, Abu","weak"],["AL-KABI, Akram 'Abbas","strong"]],["IRAQ3","SDGT"],["circa 1976","circa 1973","17 Jul 1977"],["al 'Amarah, Iraq","al Kalamiy, Iraq","Baghdad, Iraq"],["Iraq"],[]],
 [11173,"ELMABRUK, Maftah Mohamed",[["AL MABROOK, Muftah","strong"],["ELMABRUK, Mustah","strong"],["EL MOBRUK, Maftah","strong"],["EL MABRUK, Muftah","strong"],["MAFTAH, Elmobruk","strong"],["AL-FATHALI, Al-Mabruk Muftah Muhammad","strong"],["AL-FATHALI, Al-Mabruk","strong"],["AL-HAQQ, Al-Hajj 'Abd","weak"],["AL HAQQ, Al Hajj Abd","weak"],["AL HAK, Al Haj Abd","weak"],["AL-HAQ, Haj 'Abd","weak"]],["SDGT"],["01 May 1950"],["Libya"],["Libya"],[]],
 [11174,"ELOSTA, Abdelrazag Elsharif",[["AL USTA, Abdelrazag Elsharif","strong"],["SHARIF, 'Abd al-Razzaq","strong"],["AL-USTA, 'Abd Al-Razzaq Al-Sharif","strong"],["ABU MU'AWIYA","weak"],["AL-MULAY, 'Abd","weak"]],["SDGT"],["20 Jun 1963"],["SOGUMA, LIBYA"],["United Kingdom"],[]],
 [11177,"SHAHLAI, Abdul Reza",[["SHAHLAI, Abdol Reza","strong"],["SHALA'I, Abdul Reza","strong"],["SHALAI, 'Abd-al Reza","strong"],["SHAHLAI, 'Abdorreza","strong"],["SHAHLA'I, Abdolreza","strong"],["SHAHLAEE, Abdul-Reza","strong"],["YUSEF, Hajj","weak"],["YUSIF, Haji","weak"],["YASIR, Hajji","weak"],["YUSIF, Hajji","weak"],["ABU-AL-KARKH', 'Yusuf","weak"]],["IRAQ3","IRGC","SDGT","IFSR"],["circa 1957"],[],[],[]],
@@ -1293,9 +1293,9 @@
 [15557,"MINA'I, Mohammad",[["MINAEE, Muhamed","strong"]],["SDGT","IFSR","IRGC"],["1964"],["Iran"],[],["Iran"]],
 [15558,"AL-MAKSUSI, Sayyid Salah Mahdi Hantush",[["SALAH, Sayyid","weak"],["HAWRA, Abu","weak"],["AL-MUSAWI, Sayyid Salah","strong"]],["SDGT"],["1973","1971"],[],["Iraq"],[]],
 [15559,"AL-HAMIDAWI, Riyad Yunis Jasim",[["TUQA, Abu","weak"],["TAQI, Abu","weak"]],["SDGT"],["16 Jan 1974"],["Baghdad, Iraq"],[],[]],
-[15570,"ABBASI-DAVANI, Fereidoun",[["ABBASI DAVANI, Fereidoon","strong"],["ABBASI-DAVANI, Fereidun","strong"],["ABBASI, Fereydoon","strong"],["ABBASI, Fereidoun","strong"],["DR. ABBASI","weak"],["ABBASI DAVANI, Fereydoon","strong"]],["IFSR","NPWMD"],["1959","1958"],["Abadan, Iran"],[],[]],
+[15570,"ABBASI-DAVANI, Fereidoun",[["ABBASI DAVANI, Fereidoon","strong"],["ABBASI-DAVANI, Fereidun","strong"],["ABBASI, Fereydoon","strong"],["ABBASI, Fereidoun","strong"],["DR. ABBASI","weak"],["ABBASI DAVANI, Fereydoon","strong"]],["IFSR","NPWMD"],["1958","1959"],["Abadan, Iran"],[],[]],
 [15573,"MOZAFFARINIA, Reza",[["MOZAFFARINIA HOSEIN, Reza","strong"],["MOZAFFARI NIA, Reza","strong"],["MOZZAFARNIA, Reza","strong"],["MOZAFFARI-NIA, Reza","strong"],["MOZAFFARI-NIYA, Reza","strong"],["MOZAFARNIA, Reza","strong"],["MOZAFARI-NIYA, Reza","strong"]],["IFSR","NPWMD"],["1959"],["Isfahan, Iran"],["Iran"],[]],
-[15581,"QASIM, Mohammed",[["QASIM, Muhammad","strong"]],["SDGT"],["1965","1976"],["Pakistan"],[],["Pakistan"]],
+[15581,"QASIM, Mohammed",[["QASIM, Muhammad","strong"]],["SDGT"],["1976","1965"],["Pakistan"],[],["Pakistan"]],
 [15582,"KALIM, Musa",[["KHALIM, Musa","strong"],["BARICH, Musa Kalim","strong"],["KALIM, Mohammed Musa","strong"],["ALIZAI, Musa Khalim","strong"],["QALEM, Musa","strong"],["QALIM, Musa","strong"],["KHALEEM, Musa","strong"],["KALEEM, Musa","strong"]],["SDGT"],[],["Pakistan"],[],["Pakistan"]],
 [15584,"AL-MUSAWI, Ali Mussa Daqduq",[["DAQDUQ, Ali Mussa","strong"],["JABUR AL-LAMI, Hamid Muhammad","strong"],["AL-LAMI, Hamid Muhammad","strong"],["AL-MASUI, Husayn Muhammad Jabur","strong"],["AL-MUSUI, Hamid Muhammad Jabur","strong"],["AL-MUSAWI, Hamid Muhammad Daqduq","strong"],["AL-MUSAWI, Hamid Muhammad Jabur","strong"],["'ABD AL-YUNIS, Hamid Majid","strong"]],["SDGT"],["01 Sep 1969","31 Dec 1971","09 Aug 1971","09 Sep 1970","09 Aug 1969","05 Mar 1972"],["Beirut, Lebanon","Al-Karradah, Baghdad, Iraq"],["Lebanon"],[]],
 [15587,"JABER, Mohammad",[["JABIR, Muhammad Mahruz","strong"],["JABIR, Muhammad Muhraz","strong"],["JA FAR, Abu","strong"],["JABIR, Muhammad Muhriz","strong"],["JABIR, Muhammad","strong"],["JABIR, Mohammad","strong"],["JA'FAR, Abu","strong"]],["PAARSSR-EO13894"],["23 Jan 1957"],["Latakia, Syria"],[],[]],
@@ -7545,5 +7545,16 @@
 [59250,"ARABNEJAD, Mojtaba",[],["SDGT","IFSR"],["04 Jun 1984"],[],["Iran"],[]],
 [59251,"BAVAND, Mohammad Javad",[],["IRAN-EO13902"],["08 May 1984"],[],["Iran"],[]],
 [59252,"TAJ, Majid",[],["IRAN-EO13902"],["22 Mar 1969"],[],["Iran"],[]],
-[59253,"SERVATI, Mohammadhossein",[["SARVATI, Mohammad Hosein","strong"]],["SDGT","IFSR"],["06 Nov 1984"],["Tehran, Iran"],["Iran"],[]]
+[59253,"SERVATI, Mohammadhossein",[["SARVATI, Mohammad Hosein","strong"]],["SDGT","IFSR"],["06 Nov 1984"],["Tehran, Iran"],["Iran"],[]],
+[59311,"IVANOV, Mykhailo",[["IVANOV, Mykhailo Igorevich","strong"]],["IRAN-EO13902"],["05 Jun 1977"],["Odessa, Ukraine"],["Ukraine"],[]],
+[59318,"KUZNETSOV, Oleksii",[],["IRAN-EO13902"],["27 Feb 2001"],[],["Ukraine"],[]],
+[59322,"ROMANOVSCAIA, Ludmila",[],["IRAN-EO13902"],["07 Jan 1958"],["Chisinau, Moldova"],["Moldova"],[]],
+[59326,"BARANSKYI, Viktor",[["BARANSKY, Viktor Sergeevich","strong"],["BARANSKY, Victor Sergeevich","strong"]],["IRAN-EO13902"],["07 May 1985"],["Odessa, Ukraine"],["Ukraine","Moldova","Romania","Russia"],[]],
+[59329,"STERGIOPOULOS, Alexandros",[],["SDGT"],["04 Nov 1980"],["Athens, Greece"],["Greece"],[]],
+[59332,"SAMSON, Alina",[["ROMANOVSCAIA, Alina","strong"]],["IRAN-EO13902"],["13 Jul 1979"],[],["Moldova"],[]],
+[59335,"FLOURIS, Ioannis",[["FLOURIS, John","weak"]],["SDGT"],["09 Mar 1987"],["Marousi, Greece"],["Greece"],[]],
+[59338,"HAMED, Karim Mohamed Osman",[["HAMID, Karim Muhammad Uthman","strong"]],["SDGT"],["13 Feb 1982"],["Cairo, Egypt"],["Egypt"],[]],
+[59339,"CHRISTOFORIDI, Labrini",[["CHRISTOFORIDI, Lamprini","strong"]],["SDGT"],["04 Aug 1998"],[],["Greece"],[]],
+[59342,"IALAIA, Ariadne",[["IALAIA, Arina","strong"]],["SDGT"],["02 Dec 1997"],[],["Greece"],[]],
+[59346,"AVERIN, Kirill Vladimirovich",[],["SDGT"],["29 May 1992"],["Novorossiysk, Russia"],["Russia"],[]]
 ]}
