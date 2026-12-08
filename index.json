@@ -3,20 +3,20 @@
   "list": "OFAC SDN",
   "source": {
     "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML",
-    "publish_date": "2026-12-02",
-    "record_count": 19630,
-    "sha256": "9f16afc9ae4af5bd81f984ceccc81774dbd3218def62bcd553dfd1e3aea87274",
-    "last_modified": "2026-12-02T14:33:12Z",
+    "publish_date": "2026-12-07",
+    "record_count": 19567,
+    "sha256": "77d9395b6853881820a9ed45e804f829025de2823523670833a087ae66fbd172",
+    "last_modified": "2026-12-07T15:02:01Z",
     "digest_verified": true
   },
   "generator": "0c4ffb52dd6ecef96032d7f6de273177b83f37b62672e0b61f52663b827d4c31",
-  "checked_at": "2026-12-07T08:38:27Z",
+  "checked_at": "2026-12-08T02:21:39Z",
   "counts": {
-    "entries": 19630,
+    "entries": 19567,
     "names": {
-      "Individual": 7574,
-      "Entity": 10144,
-      "Vessel": 1570,
+      "Individual": 7547,
+      "Entity": 10116,
+      "Vessel": 1562,
       "Aircraft": 342
     },
     "addresses": 1072,
@@ -51,24 +51,24 @@
   ],
   "files": {
     "addresses.json": {
-      "sha256": "017be0e088f5aa80d23c7ef605d5abe6d12364905cf73cb696d89edbfc3a1fc0",
+      "sha256": "38aa14bd9242ee3f2311efa2bf4023f7bd91f66c6797333c33b901056df5c07c",
       "bytes": 156057
     },
     "names/aircraft.json": {
-      "sha256": "8e2465ad5b44c74cc27a68fb0685beb8a00a338bf7ea3aae26d9dd7bc9ed268f",
+      "sha256": "3e4b72ffb27932fccdd295c0518c4081db942a504476cd4c41df5a80a7ac0fd6",
       "bytes": 17930
     },
     "names/entity.json": {
-      "sha256": "89284cf16b57dd1df6ddc8e7bbbd2595403eb3f76955eabb12ae268250b54e60",
-      "bytes": 1326288
+      "sha256": "548f17c13e9ff88c681e6d85c0d7e9f1640c83b5069de7be1c3e46e99f6215e0",
+      "bytes": 1323998
     },
     "names/individual.json": {
-      "sha256": "477baf7acf188f4a4e0d9551a499984c9054f41ec4914c7b3be19d261058daa3",
-      "bytes": 1129562
+      "sha256": "27752df5ebbaf925e48854cf7370fe3aa6ecdf59188b496e265117592d0ddd0d",
+      "bytes": 1125664
     },
     "names/vessel.json": {
-      "sha256": "690414d2f3c87f6a6675cf54955a14a8d856c5a27a897f6d78a89dfdfd05eb62",
-      "bytes": 92826
+      "sha256": "73332977fd9dd56d828a3c3886aeff19806b884fde4276932ba75bd761a6cfed",
+      "bytes": 92372
     }
   }
 }
