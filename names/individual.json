@@ -1,4 +1,4 @@
-{"format":1,"list":"OFAC SDN","as_of":"2026-12-09","type":"Individual","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
+{"format":1,"list":"OFAC SDN","as_of":"2026-12-10","type":"Individual","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
 [2674,"ABBAS, Abu",[["ZAYDAN, Muhammad","strong"]],["SDGT"],["10 Dec 1948"],[],[],[]],
 [2675,"AL RAHMAN, Shaykh Umar Abd",[],["SDGT"],["03 May 1938"],["Egypt"],[],[]],
 [2676,"AL ZAWAHIRI, Dr. Ayman",[["AL-ZAWAHIRI, Ayman","strong"],["SALIM, Ahmad Fuad","strong"],["AL-ZAWAHIRI, Aiman Muhammad Rabi","strong"]],["SDGT"],["19 Jun 1951"],["Giza, Egypt"],[],[]],
@@ -150,7 +150,7 @@
 [7329,"ABDURRAHMAN, Mohamad Iqbal",[["A RAHMAN, Mohamad Iqbal","strong"],["ABDURRAHMAN, Abu Jibril","strong"],["ABU JIBRIL","weak"],["RAHMAN, Mohamad Iqbal","strong"],["MUQTI, Fihiruddin","strong"],["MUQTI, Fikiruddin","strong"],["ABDUL RAHMAN, Mohamad Iqbal","strong"]],["SDGT"],["17 Aug 1957","17 Aug 1958"],["Tirpas-Selong Village, East Lombok, Indonesia","Korleko-Lombok Timur, Indonesia"],["Indonesia"],[]],
 [7471,"HEKMATYAR, Gulbuddin",[["HEKHMARTYAR, Gulbuddin","strong"],["HEKMATIAR, Gulbuddin","strong"],["HEKMATYAR, Gulabudin","strong"],["HEKMETYAR, Gulbudin","strong"],["HIKMETYAR, Golboddin","strong"],["KHEKMATIYAR, Gulbuddin","strong"]],["SDGT"],["01 Aug 1949"],["Konduz Province, Afghanistan"],[],[]],
 [7489,"CHIWENGA, Constantino Guveya",[["CHIWENGA, Constantino","strong"],["CHIWENGA, Constantine Gureya","strong"],["CHIWENGA, Constantino D.N.G.","strong"]],["GLOMAG"],["25 Aug 1956"],["Zimbabwe"],["Zimbabwe"],[]],
-[7513,"MNANGAGWA, Emmerson Dambudzo",[["CROCODILE","weak"],["MNANGAGWA, Emmerson","strong"]],["GLOMAG"],["15 Sep 1942","15 Sep 1946"],["Zvishavane, Zimbabwe"],["Zimbabwe"],[]],
+[7513,"MNANGAGWA, Emmerson Dambudzo",[["CROCODILE","weak"],["MNANGAGWA, Emmerson","strong"]],["GLOMAG"],["15 Sep 1946","15 Sep 1942"],["Zvishavane, Zimbabwe"],["Zimbabwe"],[]],
 [7522,"MUCHINGURI, Oppah Charm Zvipange",[["MUCHINGURI, Oppah","strong"],["MUCHINGURI, Oppah Chamu Zvipange","strong"],["MUCHINGURI KASHIRI, Oppah Chamu Zvipange","strong"]],["GLOMAG"],["14 Dec 1958"],["Mutare, Zimbabwe"],["Zimbabwe"],[]],
 [7574,"VALENCIA TRUJILLO, Joaquin Mario",[],["SDNT"],["21 Aug 1957"],["Cali, Valle, Colombia"],[],[]],
 [7647,"ADEMI, Xhevat",[],["BALKANS"],["08 Dec 1962"],["Tetovo, Macedonia"],[],[]],
@@ -755,7 +755,7 @@
 [11018,"KONY, Joseph",[],["SDGT","CAR"],["1959","1960","18 Sep 1964","1961","1963","1965"],["Odek, Omoro, Gulu, Uganda","Palaro Village, Palaro Parish, Omoro County, Gulu District, Uganda","Atyak, Uganda"],["Uganda"],[]],
 [11021,"AL-UBAYDI, Ahmad Hassan Kaka",[["AL NOBANI, Ali","strong"],["HAZIM KAKA","strong"],["AL-OBEIDI, Ahmed Hassan Kaka","strong"]],["IRAQ3"],["1949"],["Baghdad, Iraq"],["Iraq"],[]],
 [11169,"AL-DARI, Harith Sulayman",[["AL-DARI, Harith","strong"],["AL-DHARI, Harith","strong"],["AL-DARI AL-ZAWBAI, Harith","strong"],["AL-DHARI, Harith S.","strong"],["AL DARI, Hareth","strong"],["AL-DAURI, Hareth","strong"],["DARI AL-ZAWBA'I, Harith","strong"],["AL-DURI, Harith","strong"]],["IRAQ3"],["1941"],["Baghdad, Iraq"],["Iraq"],["Iraq"]],
-[11170,"AL-KABI, Arkam 'Abbas",[["AL-KA'BI, Akram Abas","strong"],["AL-KA'ABI, Sheik Akram","strong"],["AL-KA'ABI, Shaykh Abu-Akram","strong"],["ABU-MUHAMMAD","weak"],["KARUMI","weak"],["'ALI, Abu","weak"],["AL-KABI, Akram 'Abbas","strong"]],["IRAQ3","SDGT"],["circa 1976","circa 1973","17 Jul 1977"],["al 'Amarah, Iraq","al Kalamiy, Iraq","Baghdad, Iraq"],["Iraq"],[]],
+[11170,"AL-KABI, Arkam 'Abbas",[["AL-KA'BI, Akram Abas","strong"],["AL-KA'ABI, Sheik Akram","strong"],["AL-KA'ABI, Shaykh Abu-Akram","strong"],["ABU-MUHAMMAD","weak"],["KARUMI","weak"],["'ALI, Abu","weak"],["AL-KABI, Akram 'Abbas","strong"]],["IRAQ3","SDGT"],["17 Jul 1977","circa 1976","circa 1973"],["al 'Amarah, Iraq","al Kalamiy, Iraq","Baghdad, Iraq"],["Iraq"],[]],
 [11173,"ELMABRUK, Maftah Mohamed",[["AL MABROOK, Muftah","strong"],["ELMABRUK, Mustah","strong"],["EL MOBRUK, Maftah","strong"],["EL MABRUK, Muftah","strong"],["MAFTAH, Elmobruk","strong"],["AL-FATHALI, Al-Mabruk Muftah Muhammad","strong"],["AL-FATHALI, Al-Mabruk","strong"],["AL-HAQQ, Al-Hajj 'Abd","weak"],["AL HAQQ, Al Hajj Abd","weak"],["AL HAK, Al Haj Abd","weak"],["AL-HAQ, Haj 'Abd","weak"]],["SDGT"],["01 May 1950"],["Libya"],["Libya"],[]],
 [11174,"ELOSTA, Abdelrazag Elsharif",[["AL USTA, Abdelrazag Elsharif","strong"],["SHARIF, 'Abd al-Razzaq","strong"],["AL-USTA, 'Abd Al-Razzaq Al-Sharif","strong"],["ABU MU'AWIYA","weak"],["AL-MULAY, 'Abd","weak"]],["SDGT"],["20 Jun 1963"],["SOGUMA, LIBYA"],["United Kingdom"],[]],
 [11177,"SHAHLAI, Abdul Reza",[["SHAHLAI, Abdol Reza","strong"],["SHALA'I, Abdul Reza","strong"],["SHALAI, 'Abd-al Reza","strong"],["SHAHLAI, 'Abdorreza","strong"],["SHAHLA'I, Abdolreza","strong"],["SHAHLAEE, Abdul-Reza","strong"],["YUSEF, Hajj","weak"],["YUSIF, Haji","weak"],["YASIR, Hajji","weak"],["YUSIF, Hajji","weak"],["ABU-AL-KARKH', 'Yusuf","weak"]],["IRAQ3","IRGC","SDGT","IFSR"],["circa 1957"],[],[],[]],
@@ -838,7 +838,7 @@
 [11600,"KARAYILAN, Murat",[],["SDNTK"],["05 Jun 1954","1950"],["Konak, Turkey"],["Turkey"],[]],
 [11601,"ALTUN, Ali Riza",[["KIVIRCIK, Ali","strong"],["ALTUG, Risa","strong"],["RIZA, Ebubekir","strong"]],["SDNTK"],["01 Jan 1956"],["Kucuk Sobecimen, Turkey"],["Turkey"],[]],
 [11602,"AYDAR, Zubayir",[["AYDAR, Zubayin","strong"]],["SDNTK"],["01 Jan 1961"],["Yanikses, Turkey"],["Turkey"],[]],
-[11648,"KIM, Tong-Myo'ng",[["KIM, CHIN-SO'K","strong"],["KIM, JIN SOK","weak"],["KIM, TONG MYONG","strong"],["KIM, HYOK CHOL","strong"]],["NPWMD"],["1964","28 Aug 1962"],[],["Korea, North"],[]],
+[11648,"KIM, Tong-Myo'ng",[["KIM, CHIN-SO'K","strong"],["KIM, JIN SOK","weak"],["KIM, TONG MYONG","strong"],["KIM, HYOK CHOL","strong"]],["NPWMD"],["28 Aug 1962","1964"],[],["Korea, North"],[]],
 [11654,"LEYVA ESCANDON, Edgardo",[],["SDNTK"],["17 Sep 1969"],["Tijuana, Baja California, Mexico"],["Mexico"],["Mexico"]],
 [11699,"REYES GARZA, Agustin",[["DON PILO","weak"]],["SDNTK"],["21 Aug 1957"],["Guadalajara, Jalisco, Mexico","Tamaulipas, Mexico"],[],[]],
 [11705,"MORENO PEREZ, Felipe",[],["SDNTK"],["05 Dec 1964"],["Tapachula, Chiapas, Mexico"],["Mexico"],["Mexico"]],
@@ -1085,7 +1085,7 @@
 [12786,"VASQUEZ HERNANDEZ, Alfredo",[["VAZQUEZ HERNANDEZ, Alfredo","strong"],["VASQUES HERNANDEZ, Alfredo","strong"],["ALFREDO COMPADRE","weak"],["BAZAN OROZCO, Alberto","strong"],["DON ALFREDO","weak"]],["SDNTK"],["09 Aug 1955"],["Jalisco, Mexico"],["Mexico"],["Mexico"]],
 [12787,"AL-GHAMDI, Othman",[["AL-GHAMDI, Al Umairah","strong"],["AL-GHAMDI, Uthman","strong"],["AL-GHAMIDI, Uthman","strong"],["AL-GHAMDI, Uthman Ahmad Uthman","strong"],["AL-OMIRAH, Othman Ahmed Othman","strong"]],["SDGT"],["27 May 1979"],[],["Saudi Arabia"],[]],
 [12788,"BAGHBANI, Gholamreza",[["BAQBANI, Qolam Reza","strong"],["BAQBANI, Mohammad Akhusa","strong"]],["SDNTK"],["1947","05 Jan 1961"],["Zabol, Iran"],[],["Iran"]],
-[12793,"SHAHRIYARI, Behnam",[["SHAHRYARI, Behnam","strong"],["SHAHRIARI, Behnam","strong"],["HAMID, Huseyini","strong"],["MARALLU, Behnam Shahriyari","strong"],["MIR VAKILI, Seyed Ali Akbar","strong"],["MIRVAKILI, Seyed Aliakbar","strong"],["MIRVAKILI, Seyedaliakbar","strong"],["SHAHCHERAGHI, Seyed Hamid Reza","strong"]],["IFSR","SDGT"],["1968","22 Sep 1967","30 Sep 1965"],[],["Iran"],[]],
+[12793,"SHAHRIYARI, Behnam",[["SHAHRYARI, Behnam","strong"],["SHAHRIARI, Behnam","strong"],["HAMID, Huseyini","strong"],["MARALLU, Behnam Shahriyari","strong"],["MIR VAKILI, Seyed Ali Akbar","strong"],["MIRVAKILI, Seyed Aliakbar","strong"],["MIRVAKILI, Seyedaliakbar","strong"],["SHAHCHERAGHI, Seyed Hamid Reza","strong"]],["IFSR","SDGT"],["22 Sep 1967","30 Sep 1965","1968"],[],["Iran"],[]],
 [12795,"AGHA, Ahmad Zia",[["AGHA, Zia","strong"],["AHMAD, Noor","strong"],["AHMED, Noor","strong"],["AGHA SAYEED, Sia","strong"]],["SDGT"],["1974"],["Maiwand District, Qandahar Province, Afghanistan"],[],[]],
 [12796,"WAZIR, Ahmed Jan",[["KUCHI, Ahmed Jan","strong"],["ZADRAN, Ahmed Jan","strong"]],["SDGT"],["1963"],["Barlah Village, Qareh Bagh District, Ghazni Province, Afghanistan"],[],[]],
 [12797,"RABI, Fazl",[["RABI, Fazal","strong"],["RABBI, Faisal","strong"]],["SDGT"],["1972","1975"],["Kohe Safi District, Parwan Province, Afghanistan","Kapisa Province, Afghanistan","Nangarhar Province, Afghanistan","Kabul Province, Afghanistan"],[],[]],
@@ -4794,7 +4794,7 @@
 [38436,"HAJI HOSSEINI, Mostafa",[["HAJIHOSSEINI, Mostafa","strong"],["HAJJI HOSEINI ROKNABADI, Mostafa","strong"]],["CYBER2","IFSR","IRGC"],["1991"],["Meybod, Yazd Province, Iran"],["Iran"],[]],
 [38437,"HAJI HOSSEINI, Mojtaba",[["HAJIHOSSEINI, Mojtaba","strong"],["HAJJI HOSEINI ROKNABADI, Mojtaba","strong"]],["CYBER2","IFSR","IRGC"],["1991"],["Meybod, Yazd Province, Iran"],["Iran"],[]],
 [38456,"SHAKERI ASHTIJEH, Mohammad",[["SHAKERI, Mohammad","strong"]],["CYBER2","IFSR","IRGC"],["28 Nov 1997"],["Qom, Qom Province, Iran"],["Iran"],[]],
-[38496,"RIVERA ZAZUETA, Jose Angel",[["RIVERA SALAS, Miguel Angel","strong"],["El Flaco","weak"]],["ILLICIT-DRUGS-EO14059","SDGT"],["15 Aug 1987","15 Dec 1987"],["Estado de Mexico, Mexico","Sinaloa, Mexico"],["Mexico"],["Mexico"]],
+[38496,"RIVERA ZAZUETA, Jose Angel",[["RIVERA SALAS, Miguel Angel","strong"],["El Flaco","weak"]],["ILLICIT-DRUGS-EO14059","SDGT"],["15 Aug 1987","15 Dec 1987"],["Sinaloa, Mexico","Estado de Mexico, Mexico"],["Mexico"],["Mexico"]],
 [38497,"SANTISO AGUILA, Nelton",[],["ILLICIT-DRUGS-EO14059"],["20 Aug 1970"],[],["Mexico"],["Mexico"]],
 [38498,"YANG LOPEZ, Jason Antonio",[],["ILLICIT-DRUGS-EO14059"],["29 Mar 1981"],["Mazatenango, Guatemala"],["Guatemala"],["Guatemala"]],
 [38516,"TWEHWAY, Bill",[["TWEHWAY, Bill Teah","strong"]],["GLOMAG"],["27 Oct 1965"],["River Cess Town, Liberia"],["Liberia"],[]],
@@ -6234,7 +6234,7 @@
 [49920,"HASHEMI, Sayyed Ali Seraj",[["HASHEMI, Ali","strong"],["SERAJHASHEMI, Seyed Ali","strong"]],["IFSR","NPWMD"],["05 Sep 1976"],[],["Iran"],[]],
 [49923,"SORBANI, Ezzatullah Ghasemian",[["SURBENI, Ezzatollah Ghasemian","strong"],["SORBONI, Ezzatollah Ghasemian","strong"],["GASEMIAN, Ezzatollah","strong"]],["IFSR","NPWMD"],["01 Feb 1967"],[],["Iran"],[]],
 [49966,"SWALLEH, Abubakar",[["ABUBAKAR, Swalleh","strong"],["SWALLEH, Abubaker","strong"]],["SDGT"],["13 Jan 1992"],["Mengo, Uganda"],["Uganda"],[]],
-[49967,"NABAGALA, Hamidah",[["NABAGGALA, Hamidah","strong"],["NABAGGALA, Hamida","strong"]],["SDGT"],["09 Mar 1996"],[],["Uganda"],[]],
+[49967,"NABAGALA, Hamidah",[["NABAGGALA, Hamidah","strong"],["NABAGGALA, Hamida","strong"]],["SDGT"],["23 Feb 1989"],[],["Uganda"],[]],
 [49968,"GANGAT, Zayd",[],["SDGT"],["05 Jun 1994"],["South Africa"],["South Africa"],[]],
 [49970,"SONG, Kum Hyok",[],["CYBER4"],["30 Aug 1987"],[],["Korea, North"],[]],
 [49976,"BAKINA, Alla",[],["RUSSIA-EO14024"],["19 Feb 1971"],["Moscow, Russia"],["Russia"],[]],
@@ -7579,5 +7579,7 @@
 [59338,"HAMED, Karim Mohamed Osman",[["HAMID, Karim Muhammad Uthman","strong"]],["SDGT"],["13 Feb 1982"],["Cairo, Egypt"],["Egypt"],[]],
 [59339,"CHRISTOFORIDI, Labrini",[["CHRISTOFORIDI, Lamprini","strong"]],["SDGT"],["04 Aug 1998"],[],["Greece"],[]],
 [59342,"IALAIA, Ariadne",[["IALAIA, Arina","strong"]],["SDGT"],["02 Dec 1997"],[],["Greece"],[]],
-[59346,"AVERIN, Kirill Vladimirovich",[],["SDGT"],["29 May 1992"],["Novorossiysk, Russia"],["Russia"],[]]
+[59346,"AVERIN, Kirill Vladimirovich",[],["SDGT"],["29 May 1992"],["Novorossiysk, Russia"],["Russia"],[]],
+[59360,"AL-AWLAKI, Sa'ad bin Atef",[["AL-'ATIQI AL-'AWLAQI, Sa'd Muhammad 'Ali 'Atif","strong"]],["SDGT"],["01 Feb 1979"],["al-Shu'bah, Wadi Yasbam, Shabwa Governorate, Yemen"],["Yemen"],["Yemen"]],
+[59361,"AL-QOSI, Ibrahim Ahmed Mahmoud",[["AL-SUDANI, Khubayb","weak"],["AL-SUDANI, Abu Khubaib","weak"]],["SDGT"],["03 Jul 1960"],["Atbara, Sudan"],["Sudan"],["Sudan"]]
 ]}
