@@ -1,4 +1,4 @@
-{"format":1,"list":"OFAC SDN","as_of":"2026-12-09","type":"Entity","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
+{"format":1,"list":"OFAC SDN","as_of":"2026-12-15","type":"Entity","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
 [36,"AEROCARIBBEAN AIRLINES",[["AERO-CARIBBEAN","strong"]],["CUBA"],[],[],[],[]],
 [173,"ANGLO-CARIBBEAN CO., LTD.",[["AVIA IMPORT","strong"]],["CUBA"],[],[],[],[]],
 [306,"BANCO NACIONAL DE CUBA",[["BNC","weak"],["NATIONAL BANK OF CUBA","strong"]],["CUBA"],[],[],[],[]],
@@ -10127,10 +10127,13 @@
 [59314,"POWERFUL SUPER LIMITED",[],["IRAN-EO13902"],[],[],[],[]],
 [59315,"ZINGER SHIPPING LLC FZ",[],["IRAN-EO13902"],[],[],[],[]],
 [59317,"ALLIED CHARTERING S.A.",[],["SDGT","IFSR"],[],[],[],[]],
+[59321,"LEAP SOMNANG SECURITY CO., LTD.",[],["CYBER4"],[],[],[],[]],
 [59325,"MRK SHIPMANAGEMENT SRL",[],["IRAN-EO13902"],[],[],[],[]],
 [59328,"EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",[],["IRAN-EO13902"],[],[],[],[]],
 [59330,"ZOLOS SHIPPING SRL",[["ZOLOS MARITIME","strong"]],["IRAN-EO13902"],[],[],[],[]],
+[59331,"SECURITY RESPONSE CAMBODIA CO., LTD.",[],["CYBER4"],[],[],[],[]],
 [59334,"OCEAN WIND SHIPPING LTD",[],["IRAN-EO13902"],[],[],[],[]],
+[59336,"BEST CAMBODIA SECURITY SERVICE CO., LTD.",[["BCS","weak"]],["CYBER4"],[],[],[],[]],
 [59340,"ARADAS ENERGY FZCO",[["ARADAS ENERGY DMCC","strong"]],["SDGT"],[],[],[],[]],
 [59341,"AMSTRAD MARITIME LP",[],["IRAN-EO13902"],[],[],[],[]],
 [59343,"DOMINION SHIP SERVICES LP",[],["IRAN-EO13902"],[],[],[],[]],
@@ -10144,5 +10147,8 @@
 [59355,"AMSTRAD MARITIME CO., LIMITED",[],["IRAN-EO13902"],[],[],[],[]],
 [59356,"SYNC SOLUTION, SRL",[],["IRAN-EO13902"],[],[],[],[]],
 [59357,"BUREVESTMARIN LLC",[],["SDGT"],[],[],[],[]],
-[59359,"LAKAN PRISON",[["RASHT CENTRAL PRISON","strong"],["LAKAN RASHT PRISON","strong"]],["CAATSA - IRAN"],[],[],[],[]]
+[59359,"LAKAN PRISON",[["RASHT CENTRAL PRISON","strong"],["LAKAN RASHT PRISON","strong"]],["CAATSA - IRAN"],[],[],[],[]],
+[59362,"ZD SECURITY CO., LTD.",[["BIC SECURITY","weak"]],["CYBER4"],[],[],[],[]],
+[59363,"DARA SECURITY SERVICE CO., LTD.",[],["CYBER4"],[],[],[],[]],
+[59396,"LAOS MOBILE COMMUNICATIONS SOLE CO LTD",[],["CYBER4"],[],[],[],[]]
 ]}

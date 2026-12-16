@@ -1,4 +1,4 @@
-{"format":1,"list":"OFAC SDN","as_of":"2026-12-10","type":"Individual","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
+{"format":1,"list":"OFAC SDN","as_of":"2026-12-15","type":"Individual","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
 [2674,"ABBAS, Abu",[["ZAYDAN, Muhammad","strong"]],["SDGT"],["10 Dec 1948"],[],[],[]],
 [2675,"AL RAHMAN, Shaykh Umar Abd",[],["SDGT"],["03 May 1938"],["Egypt"],[],[]],
 [2676,"AL ZAWAHIRI, Dr. Ayman",[["AL-ZAWAHIRI, Ayman","strong"],["SALIM, Ahmad Fuad","strong"],["AL-ZAWAHIRI, Aiman Muhammad Rabi","strong"]],["SDGT"],["19 Jun 1951"],["Giza, Egypt"],[],[]],
@@ -1085,7 +1085,7 @@
 [12786,"VASQUEZ HERNANDEZ, Alfredo",[["VAZQUEZ HERNANDEZ, Alfredo","strong"],["VASQUES HERNANDEZ, Alfredo","strong"],["ALFREDO COMPADRE","weak"],["BAZAN OROZCO, Alberto","strong"],["DON ALFREDO","weak"]],["SDNTK"],["09 Aug 1955"],["Jalisco, Mexico"],["Mexico"],["Mexico"]],
 [12787,"AL-GHAMDI, Othman",[["AL-GHAMDI, Al Umairah","strong"],["AL-GHAMDI, Uthman","strong"],["AL-GHAMIDI, Uthman","strong"],["AL-GHAMDI, Uthman Ahmad Uthman","strong"],["AL-OMIRAH, Othman Ahmed Othman","strong"]],["SDGT"],["27 May 1979"],[],["Saudi Arabia"],[]],
 [12788,"BAGHBANI, Gholamreza",[["BAQBANI, Qolam Reza","strong"],["BAQBANI, Mohammad Akhusa","strong"]],["SDNTK"],["1947","05 Jan 1961"],["Zabol, Iran"],[],["Iran"]],
-[12793,"SHAHRIYARI, Behnam",[["SHAHRYARI, Behnam","strong"],["SHAHRIARI, Behnam","strong"],["HAMID, Huseyini","strong"],["MARALLU, Behnam Shahriyari","strong"],["MIR VAKILI, Seyed Ali Akbar","strong"],["MIRVAKILI, Seyed Aliakbar","strong"],["MIRVAKILI, Seyedaliakbar","strong"],["SHAHCHERAGHI, Seyed Hamid Reza","strong"]],["IFSR","SDGT"],["22 Sep 1967","30 Sep 1965","1968"],[],["Iran"],[]],
+[12793,"SHAHRIYARI, Behnam",[["SHAHRYARI, Behnam","strong"],["SHAHRIARI, Behnam","strong"],["HAMID, Huseyini","strong"],["MARALLU, Behnam Shahriyari","strong"],["MIR VAKILI, Seyed Ali Akbar","strong"],["MIRVAKILI, Seyed Aliakbar","strong"],["MIRVAKILI, Seyedaliakbar","strong"],["SHAHCHERAGHI, Seyed Hamid Reza","strong"]],["IFSR","SDGT"],["1968","22 Sep 1967","30 Sep 1965"],[],["Iran"],[]],
 [12795,"AGHA, Ahmad Zia",[["AGHA, Zia","strong"],["AHMAD, Noor","strong"],["AHMED, Noor","strong"],["AGHA SAYEED, Sia","strong"]],["SDGT"],["1974"],["Maiwand District, Qandahar Province, Afghanistan"],[],[]],
 [12796,"WAZIR, Ahmed Jan",[["KUCHI, Ahmed Jan","strong"],["ZADRAN, Ahmed Jan","strong"]],["SDGT"],["1963"],["Barlah Village, Qareh Bagh District, Ghazni Province, Afghanistan"],[],[]],
 [12797,"RABI, Fazl",[["RABI, Fazal","strong"],["RABBI, Faisal","strong"]],["SDGT"],["1972","1975"],["Kohe Safi District, Parwan Province, Afghanistan","Kapisa Province, Afghanistan","Nangarhar Province, Afghanistan","Kabul Province, Afghanistan"],[],[]],
@@ -7572,7 +7572,9 @@
 [59311,"IVANOV, Mykhailo",[["IVANOV, Mykhailo Igorevich","strong"]],["IRAN-EO13902"],["05 Jun 1977"],["Odessa, Ukraine"],["Ukraine"],[]],
 [59318,"KUZNETSOV, Oleksii",[],["IRAN-EO13902"],["27 Feb 2001"],[],["Ukraine"],[]],
 [59322,"ROMANOVSCAIA, Ludmila",[],["IRAN-EO13902"],["07 Jan 1958"],["Chisinau, Moldova"],["Moldova"],[]],
+[59323,"SOPHAT, Ban",[],["CYBER4"],["03 Apr 1978"],["Kompongsiem District, Kompongcham Province, Cambodia"],["Cambodia"],[]],
 [59326,"BARANSKYI, Viktor",[["BARANSKY, Viktor Sergeevich","strong"],["BARANSKY, Victor Sergeevich","strong"]],["IRAN-EO13902"],["07 May 1985"],["Odessa, Ukraine"],["Ukraine","Moldova","Romania","Russia"],[]],
+[59327,"KIMLEAP, Phat",[],["CYBER4"],["04 Nov 1993"],[],["Cambodia"],[]],
 [59329,"STERGIOPOULOS, Alexandros",[],["SDGT"],["04 Nov 1980"],["Athens, Greece"],["Greece"],[]],
 [59332,"SAMSON, Alina",[["ROMANOVSCAIA, Alina","strong"]],["IRAN-EO13902"],["13 Jul 1979"],[],["Moldova"],[]],
 [59335,"FLOURIS, Ioannis",[["FLOURIS, John","weak"]],["SDGT"],["09 Mar 1987"],["Marousi, Greece"],["Greece"],[]],
