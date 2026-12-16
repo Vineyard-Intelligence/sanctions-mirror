@@ -1,4 +1,4 @@
-{"format":1,"list":"OFAC SDN","as_of":"2026-12-10","type":"Aircraft","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
+{"format":1,"list":"OFAC SDN","as_of":"2026-12-16","type":"Aircraft","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
 [15432,"EP-GOL",[],["SDGT"],[],[],[],[]],
 [15433,"EP-GOQ",[],["SDGT"],[],[],[],[]],
 [15434,"EP-GOY",[],["SDGT"],[],[],[],[]],
@@ -340,5 +340,6 @@
 [50687,"EP-MJF",[],["SDGT","IFSR"],[],[],[],[]],
 [56376,"EP-MJG",[],["SDGT","IFSR"],[],[],[],[]],
 [57407,"EP-MTE",[],["IFSR","NPWMD","SDGT"],[],[],[],[]],
-[57408,"EP-MTB",[],["IFSR","NPWMD","SDGT"],[],[],[],[]]
+[57408,"EP-MTB",[],["IFSR","NPWMD","SDGT"],[],[],[],[]],
+[59352,"C6-JET",[],["ILLICIT-DRUGS-EO14059"],[],[],[],[]]
 ]}
