@@ -1,4 +1,4 @@
-{"format":1,"list":"OFAC SDN","as_of":"2026-12-16","type":"Individual","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
+{"format":1,"list":"OFAC SDN","as_of":"2026-12-17","type":"Individual","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
 [2674,"ABBAS, Abu",[["ZAYDAN, Muhammad","strong"]],["SDGT"],["10 Dec 1948"],[],[],[]],
 [2675,"AL RAHMAN, Shaykh Umar Abd",[],["SDGT"],["03 May 1938"],["Egypt"],[],[]],
 [2676,"AL ZAWAHIRI, Dr. Ayman",[["AL-ZAWAHIRI, Ayman","strong"],["SALIM, Ahmad Fuad","strong"],["AL-ZAWAHIRI, Aiman Muhammad Rabi","strong"]],["SDGT"],["19 Jun 1951"],["Giza, Egypt"],[],[]],
@@ -2079,7 +2079,7 @@
 [21143,"MUTONDO, Kalev",[["MUTOND, Kalev","strong"],["MUTOID, Kalev","strong"],["MUTOMBO, Kalev","strong"],["MUTUND, Kalev","strong"],["KALEV, Motono","strong"],["KALEV KATANGA, Mutondo","strong"],["KALEV, Mutundo","strong"],["MUTONDO KATANGA, Kalev","strong"]],["DRCONGO"],["03 Mar 1957"],["Kasaji, Democratic Republic of the Congo","Likasi, Katanga, Democratic Republic of the Congo"],["Congo, Democratic Republic of the"],[]],
 [21144,"BOSHAB, Evariste",[["BOSHAB, Evarist","strong"],["BOSHAB MABUTSH, Evariste","strong"],["BOSHAB MABUDJ, Evariste","strong"],["BOSHAB MABUDJ-MA-BILENGE, Evariste","strong"],["BOSHAB MABUDJ MA BILENGE, Evariste","strong"],["MULUMBU BOSHAB, Evariste","strong"]],["DRCONGO"],["12 Jan 1956"],["Teke-Kalamba, Democratic Republic of the Congo","Kasai Occidentale Province, Democratic Republic of the Congo"],["Congo, Democratic Republic of the"],[]],
 [21164,"KOVALCHUK, Kirill Mikhailovich",[["KOVALCHUK, Kyrylo Mykhaylovych","strong"],["KOVALCHUK, Kyrylo Mykhailovych","strong"]],["UKRAINE-EO13661","RUSSIA-EO14024"],["22 Dec 1968"],["Moscow, Russia","St. Petersburg, Russia"],["Russia"],[]],
-[21165,"IBRAHIM, Muhammad",[],["PAARSSR-EO13894"],["1958","05 Aug 1964"],[],["Syria"],[]],
+[21165,"IBRAHIM, Muhammad",[],["PAARSSR-EO13894"],["05 Aug 1964","1958"],[],["Syria"],[]],
 [21166,"LEBEDEV, Dmitri Alekseevich",[],["UKRAINE-EO13661","RUSSIA-EO14024"],["30 Mar 1968"],["St. Petersburg, Russia"],["Russia"],[]],
 [21167,"MANSUROV, Dmitri Flerovich",[],["UKRAINE-EO13661"],["1977"],[],[],[]],
 [21168,"KLISHIN, Mikhail Alekseevich",[],["UKRAINE-EO13661"],["09 Oct 1954"],[],[],[]],
@@ -4788,7 +4788,7 @@
 [38436,"HAJI HOSSEINI, Mostafa",[["HAJIHOSSEINI, Mostafa","strong"],["HAJJI HOSEINI ROKNABADI, Mostafa","strong"]],["CYBER2","IFSR","IRGC"],["1991"],["Meybod, Yazd Province, Iran"],["Iran"],[]],
 [38437,"HAJI HOSSEINI, Mojtaba",[["HAJIHOSSEINI, Mojtaba","strong"],["HAJJI HOSEINI ROKNABADI, Mojtaba","strong"]],["CYBER2","IFSR","IRGC"],["1991"],["Meybod, Yazd Province, Iran"],["Iran"],[]],
 [38456,"SHAKERI ASHTIJEH, Mohammad",[["SHAKERI, Mohammad","strong"]],["CYBER2","IFSR","IRGC"],["28 Nov 1997"],["Qom, Qom Province, Iran"],["Iran"],[]],
-[38496,"RIVERA ZAZUETA, Jose Angel",[["RIVERA SALAS, Miguel Angel","strong"],["El Flaco","weak"]],["ILLICIT-DRUGS-EO14059","SDGT"],["15 Aug 1987","15 Dec 1987"],["Estado de Mexico, Mexico","Sinaloa, Mexico"],["Mexico"],["Mexico"]],
+[38496,"RIVERA ZAZUETA, Jose Angel",[["RIVERA SALAS, Miguel Angel","strong"],["El Flaco","weak"]],["ILLICIT-DRUGS-EO14059","SDGT"],["15 Aug 1987","15 Dec 1987"],["Sinaloa, Mexico","Estado de Mexico, Mexico"],["Mexico"],["Mexico"]],
 [38497,"SANTISO AGUILA, Nelton",[],["ILLICIT-DRUGS-EO14059"],["20 Aug 1970"],[],["Mexico"],["Mexico"]],
 [38498,"YANG LOPEZ, Jason Antonio",[],["ILLICIT-DRUGS-EO14059"],["29 Mar 1981"],["Mazatenango, Guatemala"],["Guatemala"],["Guatemala"]],
 [38516,"TWEHWAY, Bill",[["TWEHWAY, Bill Teah","strong"]],["GLOMAG"],["27 Oct 1965"],["River Cess Town, Liberia"],["Liberia"],[]],
@@ -6446,7 +6446,6 @@
 [51263,"CORONADO MILLAN, Anibal Eduardo",[],["VENEZUELA"],["15 Oct 1974"],["Cumana, Venezuela"],["Venezuela"],[]],
 [51266,"GARCIA ZERPA, Julio Jose",[],["VENEZUELA"],["18 Dec 1986"],["Distrito Capital, Venezuela"],[],["Venezuela"]],
 [51268,"CASTILLO BOLLE, William Alfredo",[["CASTILLO BOLLE, Wiliam Alfredo","strong"]],["VENEZUELA"],["18 Dec 1961"],["Caracas, Venezuela"],["Venezuela"],[]],
-[51269,"CABELLO CONTRERAS, Daniella Desiree",[],["VENEZUELA"],["11 Apr 1996"],["Caracas, Venezuela"],["Venezuela"],[]],
 [51270,"MENENDEZ PRIETO, Ricardo Jose",[],["VENEZUELA"],["07 Dec 1969"],["Caracas, Venezuela"],["Venezuela"],[]],
 [51271,"NAZARET NANEZ CONTRERAS, Freddy Alfred",[["NAZARETH NANEZ CONTRERAS, Freddy Alfred","strong"],["Chucho","weak"]],["VENEZUELA"],["15 Apr 1976"],["Petare, Miranda, Venezuela"],["Venezuela"],[]],
 [51272,"PEREZ DAVILA, America Valentina",[],["VENEZUELA"],["27 Nov 1993"],["Venezuela"],[],["Venezuela"]],
