@@ -1,4 +1,4 @@
-{"format":1,"list":"OFAC SDN","as_of":"2026-12-17","type":"Individual","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
+{"format":1,"list":"OFAC SDN","as_of":"2026-12-18","type":"Individual","fields":["uid","name","aliases","programs","dates_of_birth","places_of_birth","nationalities","citizenships"],"entries":[
 [2674,"ABBAS, Abu",[["ZAYDAN, Muhammad","strong"]],["SDGT"],["10 Dec 1948"],[],[],[]],
 [2675,"AL RAHMAN, Shaykh Umar Abd",[],["SDGT"],["03 May 1938"],["Egypt"],[],[]],
 [2676,"AL ZAWAHIRI, Dr. Ayman",[["AL-ZAWAHIRI, Ayman","strong"],["SALIM, Ahmad Fuad","strong"],["AL-ZAWAHIRI, Aiman Muhammad Rabi","strong"]],["SDGT"],["19 Jun 1951"],["Giza, Egypt"],[],[]],
@@ -514,7 +514,7 @@
 [9338,"ARRIOLA MARQUEZ, Miguel Angel",[["ARREOLA MARQUEZ, Miguel Angel","strong"]],["SDNTK"],["15 Dec 1967"],["Chihuahua, Mexico"],["Mexico"],["Mexico"]],
 [9339,"ARRIOLA MARQUEZ, Oscar Arturo",[["ARREOLA MARQUEZ, Oscar Arturo","strong"]],["SDNTK"],["06 Nov 1968","11 Jun 1968"],["Chihuahua, Mexico"],["Mexico"],["Mexico"]],
 [9340,"WONG, Moon Chi",[["WU, Chaisu","strong"],["HU, Chishu","strong"],["WONG, Kamkong","strong"],["CHEN, Shusheng","strong"],["CHEN, Bing Shen","strong"],["HUANG, Man Chi","strong"],["CHEN, Bingshen","strong"],["WU, Chai Su","strong"],["CHI BANG","weak"],["WONG, Mun Chi","strong"],["WONG, Munchi","strong"],["HU, Chi Shu","strong"],["WONG, Kam Kong","strong"],["CHEN, Shu Sheng","strong"],["ZHANG, Jiang Ping","strong"],["CHAN, Shu Sang","strong"],["CHAN, Shusang","strong"],["WONG, Moonchi","strong"],["ZHANG, Jiangping","strong"],["DU, Yurong","strong"],["DU, Yu Rong","strong"],["HUANG, Manchi","strong"]],["SDNTK"],["18 Mar 1961","21 Apr 1945","25 Jan 1947","08 Feb 1955","03 Aug 1958","08 Aug 1958"],["China"],["China"],["China","Cambodia"]],
-[9341,"GAXIOLA MEDINA, Rigoberto",[["MEDINA SAENZ, Enrique","strong"],["MORALES GUERRERO, Juan Antonio","strong"],["SAENZ MEDINA, Enrique","strong"]],["SDNTK"],["27 Oct 1950","27 Sep 1950"],["Sinaloa, Mexico"],["Mexico"],["Mexico"]],
+[9341,"GAXIOLA MEDINA, Rigoberto",[["MEDINA SAENZ, Enrique","strong"],["MORALES GUERRERO, Juan Antonio","strong"],["SAENZ MEDINA, Enrique","strong"]],["SDNTK"],["27 Sep 1950","27 Oct 1950"],["Sinaloa, Mexico"],["Mexico"],["Mexico"]],
 [9344,"DIODATO DEL GALLO, Marco Marino",[["RENATO","weak"]],["SDNTK"],["28 Jan 1957"],["Italy"],["Italy"],["Italy","Bolivia"]],
 [9353,"AL-TIKRITI, Bashar Sabawi Ibrahim Hasan",[["AL-TIKRITI, Bashar Sab'awi Ibrahim Hasan","strong"],["AL-TIKRITI, Bashir Sab'awi Ibrahim Al-Hasan","strong"],["AL-TIKRITI, Bashir Sabawi Ibrahim Al-Hassan","strong"],["AL-BAYJAT, Bashar Sabawi Ibrahim Hasan","strong"],["'ABDULLAH, 'Ali Zafir","strong"]],["IRAQ2"],["17 Jul 1970"],["Baghdad, Iraq"],["Iraq"],[]],
 [9354,"AL-TIKRITI, Sa'd Sabawi Ibrahim Hasan",[["AL-TIKRITI, Sa'ad Sabawi Ibrahim Hasan","strong"],["AL-TIKRITI, Sa'd Sab'awi Hasan","strong"]],["IRAQ2"],["19 Sep 1988"],[],["Iraq"],[]],
@@ -1085,7 +1085,7 @@
 [12786,"VASQUEZ HERNANDEZ, Alfredo",[["VAZQUEZ HERNANDEZ, Alfredo","strong"],["VASQUES HERNANDEZ, Alfredo","strong"],["ALFREDO COMPADRE","weak"],["BAZAN OROZCO, Alberto","strong"],["DON ALFREDO","weak"]],["SDNTK"],["09 Aug 1955"],["Jalisco, Mexico"],["Mexico"],["Mexico"]],
 [12787,"AL-GHAMDI, Othman",[["AL-GHAMDI, Al Umairah","strong"],["AL-GHAMDI, Uthman","strong"],["AL-GHAMIDI, Uthman","strong"],["AL-GHAMDI, Uthman Ahmad Uthman","strong"],["AL-OMIRAH, Othman Ahmed Othman","strong"]],["SDGT"],["27 May 1979"],[],["Saudi Arabia"],[]],
 [12788,"BAGHBANI, Gholamreza",[["BAQBANI, Qolam Reza","strong"],["BAQBANI, Mohammad Akhusa","strong"]],["SDNTK"],["1947","05 Jan 1961"],["Zabol, Iran"],[],["Iran"]],
-[12793,"SHAHRIYARI, Behnam",[["SHAHRYARI, Behnam","strong"],["SHAHRIARI, Behnam","strong"],["HAMID, Huseyini","strong"],["MARALLU, Behnam Shahriyari","strong"],["MIR VAKILI, Seyed Ali Akbar","strong"],["MIRVAKILI, Seyed Aliakbar","strong"],["MIRVAKILI, Seyedaliakbar","strong"],["SHAHCHERAGHI, Seyed Hamid Reza","strong"]],["IFSR","SDGT"],["22 Sep 1967","30 Sep 1965","1968"],[],["Iran"],[]],
+[12793,"SHAHRIYARI, Behnam",[["SHAHRYARI, Behnam","strong"],["SHAHRIARI, Behnam","strong"],["HAMID, Huseyini","strong"],["MARALLU, Behnam Shahriyari","strong"],["MIR VAKILI, Seyed Ali Akbar","strong"],["MIRVAKILI, Seyed Aliakbar","strong"],["MIRVAKILI, Seyedaliakbar","strong"],["SHAHCHERAGHI, Seyed Hamid Reza","strong"]],["IFSR","SDGT"],["1968","22 Sep 1967","30 Sep 1965"],[],["Iran"],[]],
 [12795,"AGHA, Ahmad Zia",[["AGHA, Zia","strong"],["AHMAD, Noor","strong"],["AHMED, Noor","strong"],["AGHA SAYEED, Sia","strong"]],["SDGT"],["1974"],["Maiwand District, Qandahar Province, Afghanistan"],[],[]],
 [12796,"WAZIR, Ahmed Jan",[["KUCHI, Ahmed Jan","strong"],["ZADRAN, Ahmed Jan","strong"]],["SDGT"],["1963"],["Barlah Village, Qareh Bagh District, Ghazni Province, Afghanistan"],[],[]],
 [12797,"RABI, Fazl",[["RABI, Fazal","strong"],["RABBI, Faisal","strong"]],["SDGT"],["1972","1975"],["Kohe Safi District, Parwan Province, Afghanistan","Kapisa Province, Afghanistan","Nangarhar Province, Afghanistan","Kabul Province, Afghanistan"],[],[]],
@@ -2079,7 +2079,7 @@
 [21143,"MUTONDO, Kalev",[["MUTOND, Kalev","strong"],["MUTOID, Kalev","strong"],["MUTOMBO, Kalev","strong"],["MUTUND, Kalev","strong"],["KALEV, Motono","strong"],["KALEV KATANGA, Mutondo","strong"],["KALEV, Mutundo","strong"],["MUTONDO KATANGA, Kalev","strong"]],["DRCONGO"],["03 Mar 1957"],["Kasaji, Democratic Republic of the Congo","Likasi, Katanga, Democratic Republic of the Congo"],["Congo, Democratic Republic of the"],[]],
 [21144,"BOSHAB, Evariste",[["BOSHAB, Evarist","strong"],["BOSHAB MABUTSH, Evariste","strong"],["BOSHAB MABUDJ, Evariste","strong"],["BOSHAB MABUDJ-MA-BILENGE, Evariste","strong"],["BOSHAB MABUDJ MA BILENGE, Evariste","strong"],["MULUMBU BOSHAB, Evariste","strong"]],["DRCONGO"],["12 Jan 1956"],["Teke-Kalamba, Democratic Republic of the Congo","Kasai Occidentale Province, Democratic Republic of the Congo"],["Congo, Democratic Republic of the"],[]],
 [21164,"KOVALCHUK, Kirill Mikhailovich",[["KOVALCHUK, Kyrylo Mykhaylovych","strong"],["KOVALCHUK, Kyrylo Mykhailovych","strong"]],["UKRAINE-EO13661","RUSSIA-EO14024"],["22 Dec 1968"],["Moscow, Russia","St. Petersburg, Russia"],["Russia"],[]],
-[21165,"IBRAHIM, Muhammad",[],["PAARSSR-EO13894"],["05 Aug 1964","1958"],[],["Syria"],[]],
+[21165,"IBRAHIM, Muhammad",[],["PAARSSR-EO13894"],["1958","05 Aug 1964"],[],["Syria"],[]],
 [21166,"LEBEDEV, Dmitri Alekseevich",[],["UKRAINE-EO13661","RUSSIA-EO14024"],["30 Mar 1968"],["St. Petersburg, Russia"],["Russia"],[]],
 [21167,"MANSUROV, Dmitri Flerovich",[],["UKRAINE-EO13661"],["1977"],[],[],[]],
 [21168,"KLISHIN, Mikhail Alekseevich",[],["UKRAINE-EO13661"],["09 Oct 1954"],[],[],[]],
@@ -7086,7 +7086,7 @@
 [56929,"SHINDE, Akash Anant",[],["IRAN-EO13846"],["22 Jul 2000"],[],["India"],[]],
 [56930,"BORISOV, Andrey Viktorovich",[],["SDGT"],["18 Mar 1978"],["Moscow, Russia"],["Russia"],[]],
 [56936,"MAGED, Mohamed Nayef",[["MAJED, Mohamed","strong"]],["SDGT"],["30 Sep 1989"],[],["Lebanon"],[]],
-[56980,"RIVAS NUNEZ, Juan Gabriel",[["APONTE RODRIGUEZ, Wilson Starling","strong"],["Negro Juancho","weak"],["Juancho","weak"],["APONTE RODRIGUEZ, Wilson Stalyn","strong"]],["TCO","SDGT"],["02 Oct 1981"],[],["Venezuela"],[]],
+[56980,"RIVAS NUNEZ, Juan Gabriel",[["Negro Juancho","weak"],["Juancho","weak"]],["TCO","SDGT"],["02 Oct 1981"],[],["Venezuela"],[]],
 [56990,"ZELENYUK, Sergey Sergeyevich",[["ZELENYUK, Sergei Sergeevich","strong"],["ZELENYUK, Sergey Sergeevich","strong"],["SRGSRGSRG111","weak"],["MORTENOIR","weak"]],["CYBER4","PAIPA","CAATSA - RUSSIA"],["17 Mar 1994"],["Saint Petersburg, Russia"],["Russia"],[]],
 [56993,"VASANOVICH, Marina Evgenyevna",[["VASANOVICH, Marina Yevgenyevna","strong"]],["CYBER4","CAATSA - RUSSIA"],["21 Nov 2003"],["Novocherkassk, Rostovskaya Oblast, Russia"],["Russia"],[]],
 [56994,"MAMASHOYEV, Azizjon Makhmudovich",[["MAMASHOYEV, Azizjon Maxmudovich","strong"]],["CYBER4","CAATSA - RUSSIA"],["20 Feb 1987"],[],["Uzbekistan"],[]],
@@ -7592,5 +7592,14 @@
 [59342,"IALAIA, Ariadne",[["IALAIA, Arina","strong"]],["SDGT"],["02 Dec 1997"],[],["Greece"],[]],
 [59346,"AVERIN, Kirill Vladimirovich",[],["SDGT"],["29 May 1992"],["Novorossiysk, Russia"],["Russia"],[]],
 [59360,"AL-AWLAKI, Sa'ad bin Atef",[["AL-'ATIQI AL-'AWLAQI, Sa'd Muhammad 'Ali 'Atif","strong"]],["SDGT"],["01 Feb 1979"],["al-Shu'bah, Wadi Yasbam, Shabwa Governorate, Yemen"],["Yemen"],["Yemen"]],
-[59361,"AL-QOSI, Ibrahim Ahmed Mahmoud",[["AL-SUDANI, Khubayb","weak"],["AL-SUDANI, Abu Khubaib","weak"]],["SDGT"],["03 Jul 1960"],["Atbara, Sudan"],["Sudan"],["Sudan"]]
+[59361,"AL-QOSI, Ibrahim Ahmed Mahmoud",[["AL-SUDANI, Khubayb","weak"],["AL-SUDANI, Abu Khubaib","weak"]],["SDGT"],["03 Jul 1960"],["Atbara, Sudan"],["Sudan"],["Sudan"]],
+[59364,"ROCA SANCHEZ, Gustavo Renan",[],["CUBA-EO14404"],["Dec 1940"],[],["Cuba","United Kingdom"],[]],
+[59365,"CORONA CHAVEZ, Yuri",[],["CUBA-EO14404"],["Aug 1976"],[],["Cuba"],[]],
+[59366,"RECIO CARBAJAL, Roy Luis",[],["CUBA-EO14404"],["Mar 1984"],[],["Cuba"],[]],
+[59367,"KHALIQ, Iltaph",[],["CUBA-EO14404"],["09 Nov 1967"],[],["United Kingdom"],[]],
+[59370,"ESTRADA JIMENEZ, Leonor de los Dolores",[],["CUBA-EO14404"],["24 Dec 1973"],["Bayamo, Cuba"],["Cuba"],[]],
+[59392,"KRISHNAMURTHI, Gangaikondan Ramasubramaniyan",[],["IRAN-EO13846"],["31 May 1968"],[],["India"],[]],
+[59404,"LAPSIA, Harsh Jayant",[],["IRAN-EO13846"],["29 Feb 1988"],["Mumbai, India"],["India"],[]],
+[59405,"LAPSIA, Jayant Laxmichand",[["LAPSIAA, Jayyant","strong"],["LAPSIA, Jayyant","strong"]],["IRAN-EO13846"],["13 Jul 1957"],["Mumbai, India"],["India"],[]],
+[59411,"GULYUVA, Kadir Fikret",[],["IRAN-EO13846"],["16 May 1979"],["Gaziantep, Turkey"],["Turkey"],[]]
 ]}
